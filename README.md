@@ -6,7 +6,7 @@ Built for real rental shops in Vadodara, India, and designed from day one for pr
 
 > **This is a showcase.** RYDER is a commercial product, so its source code is private. This page explains what it does and how it is built. Reviewers from hiring teams can get read access to the code on request: open an issue in this repository or contact me through my GitHub profile.
 >
-> **Live demo and a feature walkthrough video:** coming soon.
+> **Live demo: [ryder-umber.vercel.app](https://ryder-umber.vercel.app)**. Browse a demo shop, search by time and see full price breakdowns. It holds demo data and test payments only, and login opens once WhatsApp verification is complete. A feature walkthrough video is coming soon.
 
 ![RYDER home page](docs/screenshots/home.jpg)
 
